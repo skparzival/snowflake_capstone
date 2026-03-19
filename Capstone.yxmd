@@ -1,0 +1,238 @@
+<?xml version="1.0"?>
+<AlteryxDocument yxmdVer="2025.2" RunE2="T">
+  <Nodes>
+    <Node ToolID="1">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.DbFileInput.DbFileInput">
+        <Position x="42" y="30" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Passwords />
+          <File />
+          <FormatSpecificOptions UseDcm="true" Format="23" RecordLimit="">
+            <Query />
+            <TableStyle>Quoted</TableStyle>
+            <CacheData>False</CacheData>
+            <Table>"CAP_DB"."RAW"."LINEITEMS"</Table>
+            <SessionReadOnly>True</SessionReadOnly>
+            <ReadUncommitted>False</ReadUncommitted>
+            <Connection DcmType="ConnectionId" DcmTitle="cap_snow — cap_user" DcmSchemaId="database-odbc-snowflake-simba-username_password">49c17f32-555d-49cf-8f19-3d1516047f15</Connection>
+            <NoProgress>True</NoProgress>
+            <PostSQL />
+            <PreSQLOnConfig>True</PreSQLOnConfig>
+            <PreSQL />
+          </FormatSpecificOptions>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>dcm:cap_snow — cap_user
+Table="CAP_DB"."RAW"."LINEITEMS"</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+        <MetaInfo connection="Output">
+          <RecordInfo>
+            <Field name="L_ORDERKEY" scale="0" size="39" source="File: &quot;CAP_DB&quot;.&quot;RAW&quot;.&quot;LINEITEMS&quot;" type="FixedDecimal" />
+            <Field name="L_PARTKEY" scale="0" size="39" source="File: &quot;CAP_DB&quot;.&quot;RAW&quot;.&quot;LINEITEMS&quot;" type="FixedDecimal" />
+            <Field name="L_SUPPKEY" scale="0" size="39" source="File: &quot;CAP_DB&quot;.&quot;RAW&quot;.&quot;LINEITEMS&quot;" type="FixedDecimal" />
+            <Field name="L_LINENUMBER" scale="0" size="39" source="File: &quot;CAP_DB&quot;.&quot;RAW&quot;.&quot;LINEITEMS&quot;" type="FixedDecimal" />
+            <Field name="L_QUANTITY" scale="2" size="14" source="File: &quot;CAP_DB&quot;.&quot;RAW&quot;.&quot;LINEITEMS&quot;" type="FixedDecimal" />
+            <Field name="L_EXTENDEDPRICE" scale="2" size="14" source="File: &quot;CAP_DB&quot;.&quot;RAW&quot;.&quot;LINEITEMS&quot;" type="FixedDecimal" />
+            <Field name="L_DISCOUNT" scale="2" size="14" source="File: &quot;CAP_DB&quot;.&quot;RAW&quot;.&quot;LINEITEMS&quot;" type="FixedDecimal" />
+            <Field name="L_TAX" scale="2" size="14" source="File: &quot;CAP_DB&quot;.&quot;RAW&quot;.&quot;LINEITEMS&quot;" type="FixedDecimal" />
+            <Field name="L_RETURNFLAG" size="1" source="File: &quot;CAP_DB&quot;.&quot;RAW&quot;.&quot;LINEITEMS&quot;" type="V_WString" />
+            <Field name="L_LINESTATUS" size="1" source="File: &quot;CAP_DB&quot;.&quot;RAW&quot;.&quot;LINEITEMS&quot;" type="V_WString" />
+            <Field name="L_SHIPDATE" source="File: &quot;CAP_DB&quot;.&quot;RAW&quot;.&quot;LINEITEMS&quot;" type="Date" />
+            <Field name="L_COMMITDATE" source="File: &quot;CAP_DB&quot;.&quot;RAW&quot;.&quot;LINEITEMS&quot;" type="Date" />
+            <Field name="L_RECEIPTDATE" source="File: &quot;CAP_DB&quot;.&quot;RAW&quot;.&quot;LINEITEMS&quot;" type="Date" />
+            <Field name="L_SHIPINSTRUCT" size="25" source="File: &quot;CAP_DB&quot;.&quot;RAW&quot;.&quot;LINEITEMS&quot;" type="V_WString" />
+            <Field name="L_SHIPMODE" size="10" source="File: &quot;CAP_DB&quot;.&quot;RAW&quot;.&quot;LINEITEMS&quot;" type="V_WString" />
+            <Field name="L_COMMENT" size="44" source="File: &quot;CAP_DB&quot;.&quot;RAW&quot;.&quot;LINEITEMS&quot;" type="V_WString" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxDbFileInput" />
+    </Node>
+    <Node ToolID="2">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.AlteryxSelect.AlteryxSelect">
+        <Position x="150" y="30" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <OrderChanged value="False" />
+          <CommaDecimal value="False" />
+          <SelectFields>
+            <SelectField field="L_ORDERKEY" selected="True" rename="order_id" />
+            <SelectField field="L_PARTKEY" selected="True" rename="part_id" />
+            <SelectField field="L_SUPPKEY" selected="True" rename="supplier_id" />
+            <SelectField field="L_LINENUMBER" selected="True" rename="line_number" />
+            <SelectField field="L_QUANTITY" selected="True" rename="quantity" />
+            <SelectField field="L_EXTENDEDPRICE" selected="True" rename="extended_price" />
+            <SelectField field="L_DISCOUNT" selected="True" rename="discount_rate" />
+            <SelectField field="L_TAX" selected="True" rename="tax_rate" />
+            <SelectField field="L_RETURNFLAG" selected="True" rename="return_flag" />
+            <SelectField field="L_LINESTATUS" selected="True" rename="line_status" />
+            <SelectField field="L_SHIPDATE" selected="True" rename="ship_date" />
+            <SelectField field="L_COMMITDATE" selected="True" rename="commit_date" />
+            <SelectField field="L_RECEIPTDATE" selected="True" rename="receipt_date" />
+            <SelectField field="L_SHIPINSTRUCT" selected="True" rename="ship_instructions" />
+            <SelectField field="L_SHIPMODE" selected="True" rename="ship_mode" />
+            <SelectField field="L_COMMENT" selected="True" rename="comment" />
+            <SelectField field="*Unknown" selected="True" />
+          </SelectFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxSelect" />
+    </Node>
+    <Node ToolID="3">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Formula.Formula">
+        <Position x="258" y="30" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <FormulaFields>
+            <FormulaField expression=" [extended_price] * (1 - [discount_rate])" field="total_price" size="14.0" type="FixedDecimal" enabled="true" />
+          </FormulaFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText><![CDATA[total_price =  [extended_price] * (1 - [discount_rate])
+]]></DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFormula" />
+    </Node>
+    <Node ToolID="4">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Filter.Filter">
+        <Position x="354" y="30" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Mode>Simple</Mode>
+          <Simple>
+            <Operator>&lt;=</Operator>
+            <Field>ship_date</Field>
+            <Operands>
+              <IgnoreTimeInDateTime>True</IgnoreTimeInDateTime>
+              <DateType>fixed</DateType>
+              <PeriodDate>2026-03-18 07:44:02</PeriodDate>
+              <PeriodType>days</PeriodType>
+              <PeriodCount>0</PeriodCount>
+              <Operand>1991-01-01</Operand>
+              <StartDate>2026-03-18 07:44:02</StartDate>
+              <EndDate>2026-03-18 07:44:02</EndDate>
+            </Operands>
+          </Simple>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>[ship_date] &lt;= "1991-01-01"</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFilter" />
+    </Node>
+    <Node ToolID="5">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.DbFileOutput.DbFileOutput">
+        <Position x="486" y="30" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <File />
+          <Passwords />
+          <Disable>False</Disable>
+          <FormatSpecificOptions UseDcm="true" MaxRecords="" Format="23">
+            <TableStyle>Quoted</TableStyle>
+            <TransactionMessages>False</TransactionMessages>
+            <Table><![CDATA[SILVER.LINEITEM_ALTERYX ]]></Table>
+            <IgnoreDropTableSQLErrors>False</IgnoreDropTableSQLErrors>
+            <OutputOption>Create</OutputOption>
+            <Connection DcmType="ConnectionId" DcmTitle="cap_snow — cap_user" DcmSchemaId="database-odbc-snowflake-simba-username_password">49c17f32-555d-49cf-8f19-3d1516047f15</Connection>
+            <PostSQL />
+            <TransactionSize>10000</TransactionSize>
+            <PreSQL />
+          </FormatSpecificOptions>
+          <MultiFile value="False" />
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText><![CDATA[dcm:cap_snow — cap_user
+Table=SILVER.LINEITEM_ALTERYX ]]></DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxDbFileOutput" />
+    </Node>
+  </Nodes>
+  <Connections>
+    <Connection>
+      <Origin ToolID="1" Connection="Output" />
+      <Destination ToolID="2" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="2" Connection="Output" />
+      <Destination ToolID="3" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="3" Connection="Output" />
+      <Destination ToolID="4" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="4" Connection="True" />
+      <Destination ToolID="5" Connection="Input" />
+    </Connection>
+  </Connections>
+  <Properties>
+    <Memory default="True" />
+    <GlobalRecordLimit value="0" />
+    <TempFiles default="True" />
+    <Annotation on="True" includeToolName="False" />
+    <ConvErrorLimit value="10" />
+    <ConvErrorLimit_Stop value="False" />
+    <CancelOnError value="False" />
+    <DisableBrowse value="False" />
+    <EnablePerformanceProfiling value="False" />
+    <RunWithE2 value="True" />
+    <DefaultTZ value="Local" />
+    <PredictiveToolsCodePage value="1252" />
+    <DisableAllOutput value="False" />
+    <ShowAllMacroMessages value="False" />
+    <ShowConnectionStatusIsOn value="True" />
+    <ShowConnectionStatusOnlyWhenRunning value="True" />
+    <ZoomLevel value="0" />
+    <LayoutType>Horizontal</LayoutType>
+    <IsTemplate value="False" />
+    <MetaInfo>
+      <NameIsFileName value="True" />
+      <Name>Capstone</Name>
+      <Description />
+      <RootToolName />
+      <ToolVersion />
+      <ToolInDb value="False" />
+      <CategoryName />
+      <SearchTags />
+      <Author />
+      <Company />
+      <Copyright />
+      <DescriptionLink actual="" displayed="" />
+      <Example>
+        <Description />
+        <File />
+      </Example>
+      <WorkflowId value="6fa50d0a-8ae5-4fb6-b9fe-1c6d7aac70e2" />
+      <Telemetry>
+        <PreviousWorkflowId value="6fed230e-e51d-4e23-bea7-b409be3baac8" />
+        <OriginWorkflowId value="6fed230e-e51d-4e23-bea7-b409be3baac8" />
+      </Telemetry>
+      <PlatformWorkflowId value="" />
+    </MetaInfo>
+    <Events>
+      <Enabled value="True" />
+    </Events>
+  </Properties>
+</AlteryxDocument>

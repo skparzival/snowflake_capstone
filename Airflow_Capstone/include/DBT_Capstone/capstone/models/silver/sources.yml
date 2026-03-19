@@ -1,0 +1,16 @@
+sources:
+  - name: src
+    database: cap_db
+    schema: raw
+    description: "raw ingestion layer - tpch data loaded from s3 and cloned tables"
+    tables:
+      - name: customers
+        description: "customer master data cloned from sourcedb.mk_mall"
+      - name: orders
+        description: "orders data cloned from sourcedb.mk_mall"
+      - name: lineitems
+        description: "line item details cloned from sourcedb.mk_mall"
+      - name: nations
+        description: "nation reference data loaded from s3"
+      - name: regions
+        description: "region reference data loaded from s3"

@@ -1,0 +1,24 @@
+
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select nation_id
+from cap_db.silver.silver_nations
+where nation_id is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
